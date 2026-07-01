@@ -1,0 +1,15 @@
+# AI T-Shirt Design Project Requirements
+# Python packages required for the design generation script
+
+# Core dependencies
+argparse>=1.4.0
+
+# For potential future enhancements
+# Pillow>=9.0.0  # For image processing
+# requests>=2.28.0  # For API calls
+# numpy>=1.21.0  # For numerical operations
+
+# Development dependencies (optional)
+# pytest>=7.0.0  # For testing
+# black>=22.0.0  # For code formatting
+# flake8>=4.0.0  # For linting
